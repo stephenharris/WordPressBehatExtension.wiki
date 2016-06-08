@@ -4,7 +4,7 @@
 
 **For the time being this project has not been submitted to packagist.org. You will need to specify the repository**
 
-```
+```json
 {
   ...
   "repositories": [
