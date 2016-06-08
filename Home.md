@@ -1,3 +1,5 @@
+## WordPress Behat Extension
+
 [Behat](http://docs.behat.org/en/v3.0/) is an open source Behavior Driven Development framework for PHP. This extension aims to provide a library of "steps" to navigate, manipulate and observe WordPress.
 
 For instance, the following step will log-in you:
